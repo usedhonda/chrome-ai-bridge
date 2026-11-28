@@ -76,7 +76,7 @@ Use this for any change that needs a design decision or has tricky edge cases. S
 1. **Gemini designs.** Send the relevant code (rings above) and ask for the approach: exact type and signature changes, the edge-case list, the tests that must exist, and every assumption about code it could not see.
 2. **The caller checks the assumptions** with `rg` and the type checker, and fixes names or signatures that do not match the checkout. Drop or rework anything that fails.
 3. **Pro implements.** Send the checked design as the task, with acceptance criteria and verification commands. Tell Pro it is a design to verify against the repository, not a patch to paste; Pro can read callers Gemini never saw and should report where the code disagrees. Because the exploration is already done, Pro spends its conversation on the change itself, which keeps it away from the length limit.
-4. **Gemini audits the diff** of Pro's PR against the invariants from step 1. Then run the review loop below for supported findings.
+4. **Gemini audits the diff** of Pro's PR against the invariants from step 1. Gemini cannot open the PR: paste the `gh pr diff` output into the task and attach the changed files at the PR head with `--context`. Then run the review loop below for supported findings.
 
 ## Run a review loop
 

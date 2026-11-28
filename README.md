@@ -81,7 +81,7 @@ Aliases are available:
 
 ```bash
 cab chatgpt --project my-project --repo https://github.com/owner/repository --visibility public "Implement the requested change and open a PR."
-cab ask gemini --project my-project --repo https://github.com/owner/repository --visibility public "Review the error handling and explain a patch."
+cab ask gemini --project my-project --repo https://github.com/owner/repository --visibility public --context src/errors.ts "Review the error handling and explain a patch."
 ```
 
 ## Agent execution lifecycle
