@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 This project began as a fork of [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) by Google LLC. Since v3 it is an independent implementation that shares no runtime code with upstream.
 
+## [Unreleased]
+
+### Changed
+
+- The `ask-ai` skill now states, in its description and in a dedicated section, that Gemini cannot read GitHub. Callers pass code with `--context`, paste PR diffs, issues and logs into the request, and do not send Gemini a GitHub URL to inspect. The playbook's Gemini audit step and the README example follow the same rule.
+
 ## [3.0.6] - 2026-11-28
 
 ### Added
